@@ -1,0 +1,4 @@
+Sanitized evidence placeholder.
+
+Recovered class details and compiler-generated metadata blobs were removed.
+The original APK was not modified.

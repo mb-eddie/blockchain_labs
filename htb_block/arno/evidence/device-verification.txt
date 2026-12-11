@@ -1,0 +1,3 @@
+Sanitized device-verification summary.
+
+Device paths, package data paths, timestamps, and APK hashes were removed.
