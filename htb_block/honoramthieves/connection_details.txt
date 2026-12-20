@@ -1,0 +1,6 @@
+{
+    "PrivateKey": "0x13fb7d7ae2060ec32ea8a16a8012a47cacef7379be96b014c23d71c63b3844b1",
+    "Address": "0xd6f909DB650c2Bbf368B8a2FD97F0B813dDB7294",
+    "TargetAddress": "0x8479db5f113A5a1539f2B2296Ae72a82C1FC5F98",
+    "setupAddress": "0xcFaeB54e49EeEeCBd57598A8EC11f39a192E2B35"
+}
