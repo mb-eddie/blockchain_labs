@@ -210,3 +210,19 @@ against unrelated public contracts or sensitive systems.
 
 Documenting and reproducing vulnerabilities is valuable when it improves security;
 publishing secrets or instructions for use outside an authorized environment is not.
+
+## Lab index
+
+- [Track index](./tracks/README.md)
+- [HTB blockchain labs](./htb_block/)
+- [Ethernaut environment](./ethernaut/)
+- [Damn Vulnerable DeFi environment](./dvdefi/damn-vulnerable-defi/)
+
+## Root track locations
+
+- [Ethernaut](./ethernaut/)
+- [Damn Vulnerable DeFi](./damn-vulnerable-defi/README.md)
+- [QuillCTF 2027-01](./quillctf-2027-01/README.md)
+- [Further labs](./further-labs/README.md)
+- [Audits](./audits/README.md)
+- [Bounties](./bounties/README.md)
